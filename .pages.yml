@@ -1,0 +1,129 @@
+media:
+  input: uploads
+  output: uploads
+
+content:
+  - name: projects
+    label: Projects
+    type: file
+    path: content/projects.json
+    format: json
+    list: true
+    fields:
+      - name: title
+        label: Project title
+        type: string
+        required: true
+      - name: category
+        label: Category
+        type: select
+        required: true
+        options:
+          values: [3D, 2D, VR, AR]
+      - name: video
+        label: YouTube link
+        type: string
+        description: Paste the YouTube link of the gameplay or trailer video.
+      - name: thumbnail
+        label: Thumbnail (optional)
+        type: image
+        description: Leave empty to use the YouTube video thumbnail.
+      - name: summary
+        label: One-line summary
+        type: string
+      - name: description
+        label: Full description
+        type: text
+      - name: role
+        label: My role
+        type: string
+      - name: tools
+        label: Tools
+        type: string
+        list: true
+      - name: links
+        label: Extra links (itch.io, GitHub, Play Store...)
+        type: object
+        list: true
+        fields:
+          - name: label
+            type: string
+          - name: url
+            type: string
+      - name: hidden
+        label: Hide this project
+        type: boolean
+        default: false
+
+  - name: site
+    label: Profile, About and Contact
+    type: file
+    path: content/site.json
+    format: json
+    fields:
+      - name: name
+        label: Name
+        type: string
+      - name: title
+        label: Job title
+        type: string
+      - name: tagline
+        label: Tagline
+        type: string
+      - name: photo
+        label: Profile photo
+        type: image
+      - name: about
+        label: About me
+        type: text
+      - name: cv
+        label: CV (PDF)
+        type: file
+      - name: email
+        label: Email
+        type: string
+      - name: whatsapp
+        label: WhatsApp number (with country code, digits only, e.g. 201123169274)
+        type: string
+      - name: socials
+        label: Social links
+        type: object
+        list: true
+        fields:
+          - name: label
+            label: Name (LinkedIn, GitHub, Instagram, itch.io, YouTube...)
+            type: string
+          - name: url
+            type: string
+      - name: skills
+        label: Skills
+        type: object
+        list: true
+        fields:
+          - name: group
+            type: string
+          - name: items
+            type: string
+            list: true
+      - name: experience
+        label: Experience
+        type: object
+        list: true
+        fields:
+          - name: role
+            type: string
+          - name: company
+            type: string
+          - name: period
+            type: string
+      - name: education
+        label: Education
+        type: object
+        list: true
+        fields:
+          - name: title
+            type: string
+          - name: place
+            type: string
+          - name: period
+            type: string

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>document.documentElement.classList.add('js');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abdelrahman Essam | Unity Game Developer</title>
+  <meta name="description" content="Portfolio of Abdelrahman Essam, Unity game developer building 2D, 3D and VR games.">
+  <meta property="og:title" content="Abdelrahman Essam | Unity Game Developer">
+  <meta property="og:description" content="2D, 3D and VR games built with Unity and C#.">
+  <meta property="og:image" content="uploads/profile.jpg">
+  <meta name="theme-color" content="#07070d">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <header class="nav">
+    <a href="#top" class="logo"><img src="favicon.svg" alt="" width="28" height="28">&lt;<span data-bind="firstName">Abdelrahman</span>/&gt;</a>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow mono">// hello, world</p>
+        <h1 data-bind="name">Abdelrahman Essam</h1>
+        <p class="role" data-bind="title">Unity Game Developer</p>
+        <p class="tagline" data-bind="tagline"></p>
+        <div class="btns">
+          <a href="#projects" class="btn btn-primary">See my work</a>
+          <a href="#" class="btn" data-cv download>Download CV</a>
+        </div>
+      </div>
+
+      <div class="game-wrap">
+        <div class="game-head mono">
+          <span>NEON DODGE</span>
+          <span>SCORE <b id="score">0</b> &nbsp; BEST <b id="best">0</b></span>
+        </div>
+        <canvas id="game" width="520" height="380" aria-label="Mini game: dodge the falling blocks and collect the orbs"></canvas>
+        <div class="game-overlay" id="gameOverlay">
+          <p class="mono overlay-title" id="overlayTitle">PRESS START</p>
+          <p class="overlay-sub" id="overlaySub">Move with arrow keys, A/D, mouse or touch. Dodge the blocks, grab the orbs.</p>
+          <div class="btns center">
+            <button class="btn btn-primary" id="playBtn">Play</button>
+            <a href="#projects" class="btn">Skip</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2 class="section-title"><span class="mono">01.</span> Projects</h2>
+      <div class="filters" id="filters" role="tablist"></div>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <section id="about" class="section">
+      <h2 class="section-title"><span class="mono">02.</span> About</h2>
+      <div class="about">
+        <div class="photo-frame"><img data-bind-src="photo" src="uploads/profile.jpg" alt="Portrait of Abdelrahman Essam"></div>
+        <div>
+          <p class="about-text" data-bind="about"></p>
+          <div id="skills" class="skills"></div>
+        </div>
+      </div>
+      <div class="timeline-wrap">
+        <div>
+          <h3 class="sub-title">Experience</h3>
+          <ul class="timeline" id="experience"></ul>
+        </div>
+        <div>
+          <h3 class="sub-title">Education</h3>
+          <ul class="timeline" id="education"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2 class="section-title"><span class="mono">03.</span> Contact</h2>
+      <p class="contact-lead">Got a project, a job, or just want to talk games? Reach out.</p>
+      <div class="contact-actions">
+        <a class="btn btn-whatsapp" id="waBtn" href="#" target="_blank" rel="noopener">WhatsApp me</a>
+        <a class="btn btn-primary" id="mailBtn" href="#">Email me</a>
+        <a class="btn" href="#" data-cv download>Download CV</a>
+      </div>
+      <div class="socials" id="socials"></div>
+    </section>
+  </main>
+
+  <footer class="footer mono">
+    <span>&copy; <span id="year"></span> <span data-bind="name">Abdelrahman Essam</span></span>
+    <a href="#top">Back to top &uarr;</a>
+  </footer>
+
+  <dialog id="modal" class="modal">
+    <div class="modal-inner">
+      <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+      <div class="video" id="modalVideo"></div>
+      <div class="modal-body">
+        <span class="tag" id="modalCat"></span>
+        <h3 id="modalTitle"></h3>
+        <p id="modalDesc"></p>
+        <p class="mono muted" id="modalRole"></p>
+        <div class="chips" id="modalTools"></div>
+        <div class="btns" id="modalLinks"></div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="assets/js/game.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/animations.js"></script>
+</body>
+</html>
