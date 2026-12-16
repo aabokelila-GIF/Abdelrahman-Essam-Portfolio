@@ -3,60 +3,80 @@
     "title": "Royal King",
     "category": "3D",
     "video": "https://youtu.be/FpTh3hafnlw",
-    "thumbnail": "",
     "summary": "A 3D game built with Unity.",
     "description": "Write a short description of the game here: the idea, the gameplay, and what you built.",
     "role": "Game developer",
-    "tools": ["Unity", "C#"],
-    "links": [],
+    "tools": [
+      "Unity",
+      "C#"
+    ],
     "hidden": false
   },
   {
     "title": "Galaxy Strike",
     "category": "3D",
     "video": "https://youtu.be/T3dvOTbcHww",
-    "thumbnail": "",
     "summary": "A 3D space shooter built with Unity.",
     "description": "Write a short description of the game here: the idea, the gameplay, and what you built.",
     "role": "Game developer",
-    "tools": ["Unity", "C#"],
-    "links": [],
+    "tools": [
+      "Unity",
+      "C#"
+    ],
     "hidden": false
   },
   {
     "title": "Rocket Boost",
     "category": "2D",
     "video": "https://youtu.be/y0XhAqXLMs0",
-    "thumbnail": "",
     "summary": "A 2D game built with Unity.",
     "description": "Write a short description of the game here: the idea, the gameplay, and what you built.",
     "role": "Game developer",
-    "tools": ["Unity", "C#"],
-    "links": [],
+    "tools": [
+      "Unity",
+      "C#"
+    ],
     "hidden": false
   },
   {
     "title": "VR Shooting Range",
     "category": "VR",
     "video": "https://youtu.be/oVHxAjs19nc",
-    "thumbnail": "",
     "summary": "A VR shooting range experience.",
     "description": "Write a short description of the project here: the idea, the interactions, and what you built.",
     "role": "VR developer",
-    "tools": ["Unity", "C#", "XR Interaction Toolkit"],
-    "links": [],
+    "tools": [
+      "Unity",
+      "C#",
+      "XR Interaction Toolkit"
+    ],
     "hidden": false
   },
   {
     "title": "VR Smart Driving Simulator",
     "category": "VR",
     "video": "https://youtu.be/V8MTsY6yGs4",
-    "thumbnail": "",
     "summary": "A VR driving simulator.",
     "description": "Write a short description of the project here: the idea, the interactions, and what you built.",
     "role": "VR developer",
-    "tools": ["Unity", "C#", "XR Interaction Toolkit"],
-    "links": [],
+    "tools": [
+      "Unity",
+      "C#",
+      "XR Interaction Toolkit"
+    ],
+    "hidden": false
+  },
+  {
+    "title": "Neon Dodge",
+    "category": "2D",
+    "video": "https://youtu.be/MgEs0fPkVs0?si=dtk4wb68yYb6hW-J",
+    "summary": "Dodge a nonstop rain of neon shapes in a fast, glowing synthwave arcade game. How long can you survive?",
+    "description": "NEON DODGE is a fast-paced arcade game set in a glowing synthwave world.\n\nPilot your neon ship and dodge the colorful shapes falling from the sky. The longer you survive, the faster they fall and the more of them come at you. One hit and it's over.\n\nFeatures\n\nSimple controls: arrow keys, A/D, mouse or touch\nDifficulty that keeps rising the longer you last\nBright neon visuals with a scrolling retro grid and twinkling stars\nSlow-motion neon explosions and screen shake\nSave your best score and try to beat it\nSettings for volume, fullscreen and screen shake",
+    "role": "Game developer",
+    "tools": [
+      "Unity",
+      "C#"
+    ],
     "hidden": false
   }
 ]
