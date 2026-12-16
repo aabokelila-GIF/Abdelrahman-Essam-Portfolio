@@ -40,7 +40,8 @@ or use the "Live Server" extension in VS Code.
 
 1. Go to https://app.pagescms.org and sign in with GitHub.
 2. Open this repository.
-3. Edit "Projects" or "Profile, About and Contact" and save. Cloudflare redeploys within about a minute.
+3. Live site
+4. Edit "Projects" or "Profile, About and Contact" and save. Cloudflare redeploys within about a minute.
 
 Categories are 3D, 2D, VR and AR. A filter only appears when at least one project uses it.
 Videos are YouTube links; thumbnails come from YouTube automatically unless you upload one.
