@@ -268,3 +268,15 @@ img { max-width: 100%; display: block; }
 }
 .logo { display: inline-flex; align-items: center; gap: 10px; }
 .logo img { width: 28px; height: 28px; border-radius: 6px; box-shadow: 0 0 14px rgba(0, 240, 255, .35); }
+
+/* Mobile nav fix: never let the logo overlap the menu */
+.nav { gap: 16px; }
+.logo { min-width: 0; flex-shrink: 1; overflow: hidden; white-space: nowrap; }
+.logo img { flex-shrink: 0; }
+.nav nav { flex-shrink: 0; white-space: nowrap; }
+@media (max-width: 640px) {
+  .logo { font-size: 0; gap: 0; }
+  .logo img { width: 34px; height: 34px; }
+}
+@media (max-width: 360px) {
+  .
