@@ -1,0 +1,33 @@
+{
+  "name": "Abdelrahman Essam",
+  "title": "Unity Game Developer",
+  "tagline": "I build 2D, 3D and VR experiences with Unity and C#.",
+  "photo": "uploads/profile.jpg",
+  "about": "Graduated from the Faculty of Science, Alexandria University, SIM (Software Industry and Multimedia) department, specializing in game development. Beyond games, I'd love to work in filmmaking and become a filmmaker.",
+  "cv": "uploads/Abdelrahman_Essam_CV.pdf",
+  "email": "abdelrahmanessamnasser15@gmail.com",
+  "whatsapp": "201123169274",
+  "socials": [
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/abdelrahman-essam1/" },
+    { "label": "GitHub", "url": "https://github.com/aabokelila-GIF" },
+    { "label": "Instagram", "url": "https://www.instagram.com/abdelrahman__essamm/" }
+  ],
+  "skills": [
+    { "group": "Game development", "items": ["Unity", "C#", "OOP", "Unity XR Interaction Toolkit", "Visual Studio", "GitHub"] },
+    { "group": "Media", "items": ["Adobe Photoshop", "Premiere Pro", "DaVinci Resolve", "After Effects"] },
+    { "group": "Soft skills", "items": ["Communication", "Presentation", "Teamwork", "Problem solving", "Adaptability", "Leadership", "Creativity", "Visual storytelling"] }
+  ],
+  "experience": [
+    { "role": "Unity Developer", "company": "Bright Vision Technology", "period": "Sep 2025 - Present" },
+    { "role": "Chief Operating Officer", "company": "ODEON Business Consultancy and Solutions", "period": "Jul 2024 - Sep 2024" },
+    { "role": "Editor", "company": "ODEON Business Consultancy and Solutions", "period": "Feb 2024 - Jun 2024" },
+    { "role": "Photographer", "company": "ODEON Business Consultancy and Solutions", "period": "2022 - 2024" },
+    { "role": "Game Development Coordinator", "company": "SemiColon (Civil Work)", "period": "Mar 2023 - Sep 2023" },
+    { "role": "Media and Marketing", "company": "HackerRank (Civil Work)", "period": "2020 - 2021" },
+    { "role": "Organizer", "company": "ICOM", "period": "2017 - 2018" }
+  ],
+  "education": [
+    { "title": "XR Development Diploma (4 months)", "place": "ITI - Information Technology Institute, New Capital Branch", "period": "Mar 2025 - Jun 2025" },
+    { "title": "Bachelor of SIM (Software Industry and Multimedia)", "place": "Faculty of Science, Alexandria University", "period": "2019 - 2023" }
+  ]
+}
